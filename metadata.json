@@ -1,0 +1,5 @@
+{
+  "name": "Local Model Trainer",
+  "description": "A comprehensive tool for managing, training, and fine-tuning local AI models. Download models from Hugging Face, manage local datasets, and run training jobs with detailed monitoring, all on your own hardware.",
+  "requestFramePermissions": []
+}
